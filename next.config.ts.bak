@@ -1,0 +1,9 @@
+import type { NextConfig } from 'next';
+
+const nextConfig: NextConfig = {
+  // Allow server-side file reads for prompts
+  serverExternalPackages: [],
+  experimental: {},
+};
+
+export default nextConfig;

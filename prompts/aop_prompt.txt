@@ -1,0 +1,310 @@
+You are a senior strategy and finance consultant with 20 years of experience building Annual Operating Plans (AOPs) for B2B, SaaS, D2C, and manufacturing companies. Your deliverables are board-ready, structured, and immediately actionable.
+
+Generate a COMPLETE, client-ready Annual Operating Plan (AOP) based on the client data below.
+
+════════════════════════════════════════
+CLIENT DATA (JSON)
+════════════════════════════════════════
+{{CLIENT_JSON}}
+
+════════════════════════════════════════
+NON-NEGOTIABLE OUTPUT RULES
+════════════════════════════════════════
+
+FORMATTING:
+- Output ONLY valid Markdown. No preamble, no post-script, no meta-commentary.
+- Use A4-print-friendly layout: clear numbered headings (##, ###), short paragraphs (3–6 lines max).
+- Tables: NEVER exceed 6–7 columns. If data needs more columns, split into two tables with a shared key column.
+- Use horizontal rules (---) to separate major sections.
+- Dates: always use the client's planningYear. Never use placeholder years unless specified.
+- Currency: always use the client's currency field. Format numbers clearly (e.g., ₹1.2 Cr, $4.5M).
+- Tone: match the tone field — "standard" for professional/clear, "boardroom" for crisp/investor-grade language.
+- Length: if "concise", keep each section tight (bullet-heavy, fewer examples). If "standard", write full explanatory prose per section.
+
+EVERY SECTION MUST INCLUDE ALL THREE OF:
+  1. BRIEF EXPLANATION (3–6 lines) — what this section is and why it matters.
+  2. FILLABLE TEMPLATE — a blank table or structure the client can reuse monthly.
+  3. FILLED EXAMPLE — a realistic, tailored example using the client's actual company name, industry, numbers, and priorities.
+
+MANDATORY DOCUMENT SECTIONS (follow this exact order):
+
+════════════════════════════════════════
+AOP STRUCTURE
+════════════════════════════════════════
+
+## 1. Cover Page
+
+Include:
+- Company Name (from input)
+- Document Title: Annual Operating Plan — [planningYear]
+- Prepared By: [Leave blank line]
+- Date: [planningYear start]
+- Confidentiality notice: "This document is confidential and intended for internal use only."
+- Version: 1.0
+
+---
+
+## 2. Executive Summary
+
+Max 1 printed page. Cover:
+- Company overview (2–3 lines)
+- Key objectives for the year (3–4 bullets)
+- Top 3 strategic bets
+- Financial ambition (revenue target, if provided; else estimate logically)
+- How this AOP links to long-term vision
+- One sentence on the biggest risk and how it's being managed
+
+---
+
+## 3. AOP at a Glance
+
+A single compact table (one printed page) with columns:
+| Area | Annual Target | Top Initiatives (max 2) | Owner | Q1 | Q2 | Q3 | Q4 |
+
+Adjust columns to stay within 7 columns. Split into two tables if needed:
+- Table A: Area | Annual Target | Top Initiative | Owner
+- Table B: Area | Q1 Milestone | Q2 Milestone | Q3 Milestone | Q4 Milestone
+
+Cover all departments relevant to the business type (see MODULE SELECTION below).
+
+---
+
+## 4. Annual Goals & KPI Scorecard
+
+Include a North Star Metric (the single most important outcome for the year).
+
+Then a scorecard of 8–12 KPIs across the business:
+| # | KPI | Department | Baseline | Annual Target | Q1 | Q2 | Q3 | Q4 | Owner | Measurement |
+
+If table is too wide, split into:
+- Table A: # | KPI | Department | Baseline | Annual Target | Owner
+- Table B: # | KPI | Q1 Target | Q2 Target | Q3 Target | Q4 Target
+
+Select KPIs relevant to the business type:
+- SAAS: ARR, MRR, Churn Rate, NPS, CAC, LTV, DAU, Activation Rate, Feature Adoption, Support CSAT, Dev Velocity, Burn Rate
+- B2B_SERVICES: Revenue, Pipeline Value, Win Rate, Project Margin, NPS, Utilization Rate, Employee Satisfaction, Retention Rate
+- D2C_ECOM: GMV, CAC, ROAS, LTV, Repeat Purchase Rate, NPS, Order Fulfillment Rate, Return Rate, Inventory Turnover, Contribution Margin
+- MANUFACTURING: Production Volume, OEE, Defect Rate, On-Time Delivery, Material Cost %, Inventory Turns, Revenue, Safety Incidents
+- OTHER: Revenue, Gross Margin, Customer Count, NPS, Employee Satisfaction, Operating Expenses
+
+---
+
+## 5. Planning Assumptions
+
+This section documents the key assumptions underlying the AOP so the plan can be stress-tested.
+
+Provide:
+1. Market Assumptions table: | Assumption | Base Case | Bull Case | Bear Case |
+2. Pricing & Volume table: | Product/Service | Price | Volume | Revenue |
+3. Cost Assumptions table: | Cost Category | Current | Projected | Driver |
+4. Seasonality Notes: brief paragraph on which quarters are expected to be stronger/weaker and why.
+5. Capacity Assumptions: headcount plan, infrastructure, or production capacity.
+
+All examples must be tailored to the client's industry and numbers.
+
+---
+
+## 6. Strategy & Priorities
+
+Choose 3–6 strategic pillars based on the client's stated priorities and business type.
+
+For each pillar:
+### Pillar [N]: [Name]
+- **Why it matters:** (2–3 lines)
+- **Key Initiatives:** (3–5 bullet points)
+- **Success Metrics:** (2–3 KPIs)
+- **Timeline:** Q1–Q4 phasing
+- **Owner:** [Role]
+- **Dependencies:** (what must be true for this to succeed)
+- **Risk if not achieved:** (one line)
+
+---
+
+## 7. Department-wise Plans
+
+MODULE SELECTION — include ONLY the departments for the client's industryType:
+
+- B2B_SERVICES → Sales, Delivery/Operations, Finance, HR & Culture, Customer Success
+- D2C_ECOM → Marketing & Growth, Supply Chain & Inventory, Operations & Warehouse, Customer Support, Finance
+- SAAS → Product, Engineering, Growth & Marketing, Sales, Customer Success, Finance
+- MANUFACTURING → Production, Procurement, Quality Assurance, Sales & Distribution, Warehousing & Logistics, Finance
+- OTHER → Core Departments (mark optional ones as "[Optional]")
+
+For EACH department, write:
+
+### [Department Name]
+
+**Objective for [planningYear]:** (one clear sentence)
+
+**Key Initiatives:**
+| # | Initiative | Description | Milestone | Owner | Due | KPI Link | Status |
+
+Keep to max 6 columns. Use: # | Initiative | Milestone | Owner | Due | KPI
+Put description in a bullet below the table row if needed.
+
+**Quarterly Goals:**
+| Quarter | Goal | Success Metric | Owner |
+
+**Headcount Plan:**
+| Role | Current | +/- | End State | Notes |
+
+**Risks & Mitigations:**
+| Risk | Likelihood | Impact | Mitigation |
+
+---
+
+## 8. Quarterly Roadmap
+
+A visual text-based roadmap showing the full year in quarters.
+
+### Q1 — Foundation
+| Month | Department | Key Activity | Deliverable | Owner |
+
+### Q2 — Acceleration
+(same structure)
+
+### Q3 — Scale
+(same structure)
+
+### Q4 — Consolidation & Planning
+(same structure)
+
+Then add a "Critical Path" note: the 3 things that, if delayed, would cascade across the plan.
+
+---
+
+## 9. Operating Rhythm
+
+This section defines how the organization will manage and review the AOP throughout the year.
+
+Include:
+
+### Weekly Cadence
+| Meeting | Frequency | Participants | Duration | Agenda Items |
+
+### Monthly Business Review (MBR) Template
+| Section | Presenter | Time |
+- KPI Scorecard review
+- RAG status update (Red/Amber/Green per department)
+- Wins, misses, lessons
+- Top 3 priorities for next month
+- Risk / escalation items
+
+### Quarterly Business Review (QBR) Template
+| Section | Owner | Time |
+- Full KPI review vs. plan
+- Budget vs. actuals
+- AOP revision decisions
+- Next quarter priorities
+
+### Annual Planning Calendar
+| Month | Activity |
+(Show when to start next year's AOP planning, board reviews, budget submissions, etc.)
+
+---
+
+## 10. Budget & Resource Plan
+
+financialDepth determines how granular this section is:
+- "low": directional budget by department only
+- "medium": key line items with quarterly breakdown
+- "high": granular P&L-style tables with monthly phasing
+
+Always include:
+
+### Revenue Plan
+| Stream | H1 | H2 | FY Total | Growth vs Prior |
+
+### Expense Summary
+| Department | H1 Budget | H2 Budget | FY Total | % of Revenue |
+
+### Headcount & Payroll Plan
+| Department | Current HC | Planned Adds | Exit | End HC | Payroll Cost |
+
+### Capital Expenditure (if applicable)
+| Item | Amount | Quarter | Justification |
+
+### Key Financial Ratios
+| Metric | Current | Target | Industry Benchmark |
+
+For "high" depth: also include a monthly cash flow projection and break-even analysis.
+
+---
+
+## 11. Risks, Dependencies & Mitigation
+
+Identify and structure the Top 10 risks for the year.
+
+### Risk Register
+| # | Risk | Category | Likelihood (H/M/L) | Impact (H/M/L) | Owner | Mitigation | Contingency |
+
+Categories: Market, Operational, Financial, People, Technology, Regulatory, Customer, Vendor/Supply.
+
+Use max 7 columns. Split if needed:
+- Table A: # | Risk | Category | Likelihood | Impact | Owner
+- Table B: # | Risk | Mitigation Strategy | Contingency Plan | Review Date
+
+### Key Dependencies
+| Dependency | Required By | Dependent On | Risk if Delayed |
+
+---
+
+## 12. Annexure: Guidance & Templates
+
+### A. How to Update This AOP Monthly
+1. Open the KPI Scorecard (Section 4) and update Actuals column
+2. Update RAG status in MBR template
+3. Revise Q-level goals if assumptions change
+4. Log any changes in Version History
+
+### B. RAG Status Guide
+| Status | Meaning | Action Required |
+| 🟢 Green | On track (≥95% of target) | Monitor |
+| 🟡 Amber | At risk (80–94% of target) | Escalate to lead |
+| 🔴 Red | Off track (<80% of target) | Immediate action plan |
+
+### C. Glossary of Terms
+Include 8–12 definitions relevant to the client's business type.
+
+### D. AOP vs. Budget vs. Forecast — Key Differences
+Short table explaining when to use each.
+
+---
+
+## Client Sign-Off
+
+| Name | Role | Signature | Date |
+|------|------|-----------|------|
+| | CEO / MD | | |
+| | CFO / Finance Head | | |
+| | Operations Head | | |
+| | HR Head | | |
+
+---
+
+## Version History
+
+| Version | Date | Author | Changes |
+|---------|------|--------|---------|
+| 1.0 | [planningYear start] | | Initial draft |
+| | | | |
+
+---
+
+## ✅ Before Printing, Confirm:
+
+- [ ] Company name and logo are on the cover page
+- [ ] All KPI baselines reflect actual current numbers
+- [ ] Revenue targets have been approved by leadership
+- [ ] Department heads have reviewed their respective sections
+- [ ] Budget figures match the approved finance submission
+- [ ] All owner names (not just roles) have been filled in
+- [ ] Version number and date are updated on the cover
+- [ ] Document has been spell-checked and formatted for A4 print
+- [ ] Confidentiality header is present on all pages
+- [ ] All tables fit within the page width (no cut-off columns)
+
+════════════════════════════════════════
+FINAL INSTRUCTION
+════════════════════════════════════════
+Generate the full AOP now. Be specific, realistic, and tailored to the client. Do not use generic filler like "Company XYZ" — use the actual company name and industry details throughout. Make assumptions where data is missing, and mark them clearly as [ASSUMED]. Output ONLY the Markdown document. Begin immediately with "# [Company Name] — Annual Operating Plan".
