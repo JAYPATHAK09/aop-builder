@@ -70,7 +70,7 @@ def company_create(request):
         return HttpResponse("Enter a company name of 1 to 120 characters.",status=400)
     company=Company.objects.create(name=name)
     Member.objects.create(company=company,user=request.user,role="owner")
-    return redirect(f"/w/{company.pk}/")
+    return redirect(f"/w/{company.pk}/workspace")
 
 @require_http_methods(["GET","POST"])
 @company_access
