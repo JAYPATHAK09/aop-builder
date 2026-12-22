@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block body %}
+<h1>{% if signup %}Create your account{% else %}Sign in to your workspace{% endif %}</h1><section><form method="post">{% csrf_token %}{{ form.as_p }}<button>{% if signup %}Create account{% else %}Sign in{% endif %}</button></form></section>
+{% if signup %}<a href="/login">Already registered? Sign in</a>{% else %}<a href="/signup">Create an account</a>{% endif %}{% endblock %}

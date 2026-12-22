@@ -1,0 +1,13 @@
+{
+  "git": {"deploymentEnabled": false},
+  "functions": {"api/team.py": {"includeFiles":"workspace/**"}},
+  "rewrites": [
+    {"source":"/team","destination":"/api/team?entry=team"},
+    {"source":"/login","destination":"/api/team?entry=login"},
+    {"source":"/signup","destination":"/api/team?entry=signup"},
+    {"source":"/logout","destination":"/api/team?entry=logout"},
+    {"source":"/companies","destination":"/api/team?entry=companies"},
+    {"source":"/w/:company","destination":"/api/team?entry=w/:company/"},
+    {"source":"/w/:company/:rest*","destination":"/api/team?entry=w/:company/:rest*"}
+  ]
+}

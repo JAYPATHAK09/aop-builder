@@ -1,0 +1,326 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Founder planning workspace · AOP Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ec;color:#162c29;font:15px/1.55 system-ui,sans-serif}header,main,footer{max-width:1120px;margin:auto;padding:20px 5%}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #b9c4b9}header strong{font:700 22px Georgia}header a,footer a{color:#245d4d}h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.09}h1{font-size:clamp(37px,6vw,70px);margin:24px 0 10px;letter-spacing:-.045em}h2{font-size:27px;margin:0 0 17px}.hero p{max-width:570px}.grid,.fields,.metrics{display:grid;gap:16px}.grid{grid-template-columns:1fr 1fr}.fields,.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.metrics{grid-template-columns:repeat(3,minmax(0,1fr));background:#153c35;color:white;margin:25px 0;padding:21px;border-radius:10px}.metrics b{display:block;font:clamp(20px,3vw,33px) Georgia;overflow-wrap:anywhere}.card{background:#fffefa;border:1px solid #d4d9cc;padding:22px;border-radius:10px;margin:12px 0}.unit{border-top:2px solid #bacbb9;padding:17px 0}.unit h3{margin:0 0 8px}.tag{font-size:12px;color:#496158;text-transform:uppercase;letter-spacing:.09em}input,select,button{font:inherit;max-width:100%;border-radius:6px;padding:8px;border:1px solid #a8b4a8;background:white;color:#152d27}input,select{width:100%}label{display:block;font-size:13px;font-weight:600;margin:7px 0}button{cursor:pointer;font-weight:650;margin:6px 4px 4px 0}button.primary{background:#245641;color:white}small{display:block;color:#526359}ul{padding-left:20px}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:7px 3px;border-bottom:1px solid #d2dacf}th{font-size:13px}.track{overflow:auto}#status{color:#254d33;min-height:1.5em}footer{font-size:13px}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ab7910}@media(max-width:740px){.grid{grid-template-columns:1fr}.metrics{gap:10px;padding:13px}.card{padding:15px}header{gap:20px}.metrics small{font-size:11px}}@media print{button,header a,footer,input[type=file]{display:none}.card,.unit{break-inside:avoid}.grid{display:block}}
+body{background:#f7f8f4;color:#1d302c}header,main{max-width:1200px}header{padding-top:16px;padding-bottom:16px}header strong{font-family:Georgia,serif;letter-spacing:-1px;font-size:25px}.brand-point{display:inline-block;width:8px;height:8px;margin-left:3px;background:#cc782f;border-radius:50%}#storageMode,.hero small{font-size:13px;color:#506256}.hero{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:22px 0 8px}.hero h1{font-size:clamp(38px,5vw,64px);margin:5px 0;overflow-wrap:anywhere}.hero p{margin:0;color:#536357}nav{display:flex;flex-wrap:wrap;border-bottom:1px solid #cbd4ca;gap:12px;margin:0 0 20px}nav button{background:none;border:0;border-radius:0;padding:11px 3px;margin:0;color:#52665a}nav button[aria-pressed=true]{color:#204a38;border-bottom:3px solid #27543e}.metrics{background:#163d32;border-radius:14px;padding:26px;gap:18px}.metrics b{margin-top:8px}.metrics div+div{border-left:1px solid #476353;padding-left:18px}.overview-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:18px}.card{border-radius:12px}.card h2{font-size:26px}.scenario{background:#eff1e6}.scenario strong{display:block;font:32px Georgia;margin:4px 0}.scenario input{accent-color:#27543e}.scenario output{float:right}#mix{margin-bottom:16px}.bar{height:9px;background:#e7ebe1;border-radius:9px;overflow:hidden}.bar i{background:#4e7555;display:block;height:100%}.mixrow{margin:14px 0}.mixrow span{display:flex;justify-content:space-between;gap:10px;overflow-wrap:anywhere}dialog{max-width:min(530px,92vw);width:510px;border:1px solid #b7c9b9;border-radius:12px;padding:22px}dialog::backdrop{background:#102d2588}.history{padding:10px 0;border-bottom:1px solid #d1d8ce}.history label{display:block}.history select{max-width:190px}.history strong{display:block}.unit h3{font:20px Georgia}#feedback:empty{margin:0}.card p{color:#465a50}.track table td:not(:first-child),.track table th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}input[type=range]{padding:0}.primary{box-shadow:0 2px 4px #162a191a}.panel[hidden]{display:none}
+@media(max-width:760px){.overview-grid{grid-template-columns:1fr;gap:0}.hero{align-items:flex-start;flex-direction:column}.metrics{padding:16px 12px;gap:8px}.metrics div+div{padding-left:8px}.metrics div{font-size:12px}.metrics b{font-size:18px}nav{gap:8px}nav button{font-size:13px}}
+@media print{.panel[hidden]{display:block}.hero button,nav,#shelf,#feedback,#settings{display:none}.overview-grid{display:block}.metrics{color:#163d32}.card{page-break-inside:auto}}
+textarea{width:100%;font:inherit;padding:8px}.evidence{border:0;border-top:1px solid #c7d3c8;padding:14px 0;margin:14px 0;min-width:0}.evidence legend{font-weight:650}.finding{border-top:1px solid #d0dacf;padding:12px 0}.finding h3{font-size:15px;margin:0}.finding b{font:25px Georgia} .track td:last-child{font-weight:600}.month-bars{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px}.month-bars button{padding:4px 0;margin:0;font-size:12px;border:0;background:transparent}.column-pair{display:flex;align-items:flex-end;justify-content:center;height:76px;gap:2px;border-bottom:1px solid #8da196}.column-pair i{width:24%;background:#99b5a4}.column-pair .observed{background:#245742}@media(max-width:530px){.month-bars{grid-template-columns:repeat(6,minmax(0,1fr))}}</style><header><strong>AOP Studio<span class="brand-point"></span></strong><span id="storageMode">Founder workspace</span></header>
+<main>
+<section class="hero"><div><small id="period"></small><h1 id="companyHeading">Operating plan</h1><p id="revisionLabel">Working draft</p></div><div><button id="library">Saved plans</button><button id="commit" class="primary">Save revision</button></div></section>
+<p id="feedback" role="status"></p>
+<nav aria-label="Workspace views"><button data-tab="overview" aria-pressed="true">Overview</button><button data-tab="model">Business units</button><button data-tab="financials">Financial plan</button><button data-tab="diligence">Due diligence</button><button data-tab="tracking">Monthly review</button><button data-tab="settings">Plan settings</button></nav>
+<section id="overview" class="panel"><section class="metrics" aria-label="Plan summary"><div>Annual target<b id="mt"></b></div><div>Driver forecast<b id="mf"></b></div><div id="gapLabel">Gap to target<b id="mg"></b></div></section>
+<div class="overview-grid"><div class="card"><h2>Revenue by business unit</h2><div id="mix"></div><button data-go="model">Edit revenue drivers →</button></div><div class="card scenario"><h2>Test a scenario</h2><p>Adjust sales volume across all units to see how the annual forecast responds.</p><label>Volume change <output id="delta">0%</output><input id="slider" type="range" min="-30" max="30" step="1" value="0"></label><small>Scenario revenue</small><strong id="scenarioRevenue"></strong><small id="scenarioGap"></small></div></div>
+<div class="card"><h2>Monthly performance</h2><p>Light bars show forecast revenue. Dark bars show reported actuals. Choose a month to review the figures.</p><div id="monthBars" class="month-bars"></div></div><div class="card"><h2>Founder review</h2><ul id="review"></ul><div class="fields"><label>Decision owner<input id="owner" placeholder="Who owns the next action?"></label><label>Next action<input id="action" placeholder="What decision will they take?"></label></div></div></section>
+<section id="model" class="panel" hidden><div class="card"><h2>Business units</h2><p>Choose a sector for each unit and enter the assumptions behind its annual revenue.</p><div id="units"></div><button id="add">+ Add business unit</button></div></section>
+<section id="financials" class="panel" hidden><div class="overview-grid"><div class="card"><h2>Annual cost budget</h2><p>Enter each cost once. Use zero for a known zero and leave missing figures blank.</p><div id="budgetInputs"></div></div><div class="card"><h2>Profit and investment</h2><table><tbody><tr><th>Gross profit</th><td id="gross"></td></tr><tr><th>EBITDA</th><td id="ebitda"></td></tr><tr><th>EBITDA margin</th><td id="margin"></td></tr><tr><th>Planned capex</th><td id="capexAmount"></td></tr></tbody></table><p>Gross profit uses the driver forecast less direct costs. EBITDA also deducts operating payroll and other operating costs. Capital purchases appear separately.</p></div></div></section><section id="diligence" class="panel" hidden><div class="card"><h2>Financial due diligence</h2><p>Compare historical records for one reporting period. Enter signed amounts in the plan currency. A blank means the evidence is still outstanding.</p><div class="fields"><label>Review period<input id="fddPeriod" placeholder="e.g. FY 2025–26"></label><label>Review owner<input id="fddOwner" placeholder="Person responsible"></label></div></div><div class="overview-grid"><div class="card"><h2>Evidence register</h2><div id="evidenceRows"></div></div><div class="card"><h2>Review findings</h2><p id="evidenceCoverage"></p><div id="findings"></div><label>Follow-up note<textarea id="fddNote" rows="4"></textarea></label><button id="evidenceExport">Export evidence CSV</button></div></div></section>
+<section id="tracking" class="panel" hidden><div class="card"><h2>Monthly review</h2><p>Compare actual revenue with the current forecast, spread evenly over 12 months.</p><div class="fields"><label>Review month<select id="month"></select></label><label>Actual monthly revenue<input type="number" min="0" step="any" id="actual" placeholder="Enter actual"></label></div><p id="variance"></p><label>Show months<select id="monthFilter"><option value="all">All months</option><option value="below">Below forecast</option><option value="missing">Missing actuals</option></select></label><button id="monthlyExport">Export full year CSV</button><div class="track"><table><thead><tr><th>Month</th><th>Forecast</th><th>Actual</th><th>Variance</th></tr></thead><tbody id="ledger"></tbody></table></div></div></section>
+<section id="settings" class="panel" hidden><div class="card"><h2>Plan settings</h2><small id="market"></small><div class="fields" id="setup"></div></div><div class="card"><h2>Plan files</h2><p>Download an editable copy, open a plan file, or print your operating summary.</p><button id="save">Download JSON</button><button id="open">Import JSON</button><button id="print">Print summary</button><input type="file" accept=".json" id="file" hidden><p role="status" id="status"></p></div><a href="https://aop-builder-three.vercel.app/">Open the full annual plan generator ↗</a></section>
+<dialog id="shelf"><h2>Saved plans</h2><p id="shelfNote"></p><div id="shelfRows"></div><button id="newPlan">Start a new plan</button><button id="copyPlan">Save draft as a new plan</button><button id="dismiss">Close</button></dialog>
+</main>
+<script>
+const profiles={
+'Hospitality':['Available rooms','Occupied nights per room / year','Average nightly rate','Occupancy, direct booking share, repeat guests',365],
+'D2C commerce':['Active buyers','Orders per buyer / year','Net order value','Acquisition cost, repeat purchase, returns'],
+'Industrial manufacturing':['Saleable units per shift','Shifts per year','Net price per unit','Yield, rejection, on-time delivery'],
+'Distribution':['Active accounts','Orders per account / year','Net invoice value','Inventory days, debtor days, overdue receivables'],
+'B2B services':['Billable team members','Billable days per person / year','Net day rate','Utilisation, renewal rate, collection days',366],
+'Education':['Available seats per cohort','Filled cohorts equivalent / year','Net fee per seat','Enrolment, fill rate, retention'],
+'Retail':['Trading locations','Transactions per location / year','Net basket value','Same-store growth, inventory turns'],
+'Agro-processing':['Input tonnes / year','Saleable yield fraction','Net price per output tonne','Recovery yield, seasonal sourcing, stock loss',1],
+'Infrastructure / EPC':['Projects','Recognised milestones per project / year','Revenue per recognised milestone','Order book, collections, cost to complete'],
+'Healthcare':['Staffed beds','Occupied days per bed / year','Net inpatient revenue per day','Occupancy, collection lag, clinical staffing',366],
+'SaaS':['Average paying accounts','Paid months per account / year','Monthly revenue per account','Retention, churn, expansion revenue',12]};
+const $=x=>document.getElementById(x),node=(t,v)=>{const e=document.createElement(t);if(v!=null)e.textContent=v;return e};
+let plan={version:1,region:'India',currency:'INR',start:4,year:2027,name:'Harbour House',target:12000000,units:[{sector:'Hospitality',name:'Room sales',a:20,b:200,c:2500}],actuals:{},owner:'',action:''},month=0;
+const money=v=>new Intl.NumberFormat(plan.region==='India'?'en-IN':'en-US',{style:'currency',currency:plan.currency,maximumFractionDigits:0}).format(v);
+function control(parent,title,value,opts,onchange,type='text',max){let l=node('label',title),e=node(opts?'select':'input');if(opts)opts.forEach(o=>e.add(new Option(o,o)));else{e.type=type;if(type==='number'){e.required=true;e.min=0;e.step='any';if(max!=null)e.max=max}}if(title==='Fiscal start year'){e.min=100;e.step=1}e.value=value;l.append(e);parent.append(l);e.addEventListener(opts?'change':'input',()=>{if(type==='number'&&(!e.validity.valid||e.value==='')){e.setCustomValidity('');e.reportValidity();return}onchange(type==='number'?Number(e.value):e.value);summary()});return e}
+function setup(){let p=$('setup');p.replaceChildren();$('market').textContent=plan.region==='India'?'India workspace · Enter values in base units. Indian digit grouping is applied to reports.':'Global workspace · Choose the reporting currency and fiscal start used by your company.';control(p,'Company',plan.name,null,v=>plan.name=v);control(p,'Planning region',plan.region,['India','Global'],v=>{plan.region=v;setup()});control(p,'Reporting currency · applies to all entered figures',plan.currency,['INR','USD','EUR','GBP','AED','CAD','AUD','JPY'],v=>{if(confirm('Interpret all existing inputs in '+v+'? This changes the reporting unit without an FX conversion.'))plan.currency=v;setup()});control(p,'Fiscal start month',plan.start,Array.from({length:12},(_,i)=>i+1),v=>{plan.start=Number(v);months()});control(p,'Fiscal start year',plan.year,null,v=>{plan.year=v;months()},'number',9999);control(p,'Annual revenue target · base currency units',plan.target,null,v=>plan.target=v,'number')}
+function units(){let root=$('units');root.replaceChildren();plan.units.forEach((u,i)=>{let wrap=node('div');wrap.className='unit';root.append(wrap);wrap.append(node('h3','Unit '+(i+1)));let g=node('div');g.className='fields';wrap.append(g);control(g,'Business unit',u.name,null,v=>u.name=v);control(g,'Operating model',u.sector,Object.keys(profiles),v=>{Object.assign(u,{sector:v,a:0,b:0,c:0});units()});let spec=profiles[u.sector];['a','b','c'].forEach((k,n)=>control(g,spec[n],u[k],null,v=>u[k]=v,'number',k==='b'?spec[4]:undefined));wrap.append(node('small','Track '+spec[3]+'.'));if(plan.units.length>1){let b=node('button','Remove unit');b.onclick=()=>{plan.units.splice(i,1);units();summary()};wrap.append(b)}})}
+function forecast(){return plan.units.reduce((s,u)=>s+u.a*u.b*u.c,0)}
+function months(){let e=$('month');e.replaceChildren();for(let i=0;i<12;i++){let d=new Date(plan.year,plan.start-1+i,1);e.add(new Option(d.toLocaleDateString('en-GB',{year:'numeric',month:'short'}),i))}e.value=month;actual()}
+function key(){return $('month').selectedOptions[0]?.text||''}
+function actual(){$('actual').value=plan.actuals[key()]??''}
+function summary(){let f=forecast(),gap=plan.target-f;$('mt').textContent=money(plan.target);$('mf').textContent=money(f);$('mg').textContent=money(gap);let items=[gap>0?'Find '+money(gap)+' of additional annual revenue or revise the target.':gap<0?'Driver forecast exceeds target by '+money(-gap)+'.':'The driver forecast matches the target.',...plan.units.map(u=>u.name+' contributes '+money(u.a*u.b*u.c)+'.'), 'Validate price and volume with the unit owner. All driver inputs are planning assumptions.'];$('review').replaceChildren(...items.map(v=>node('li',v)));let v=plan.actuals[key()];$('variance').textContent='Monthly forecast '+money(f/12)+(v==null?' · Actual pending':' · Actual variance '+money(v-f/12));syncDashboard()}
+function draw(){drawEvidence();budgetInputs();setup();units();months();$('owner').value=plan.owner;$('action').value=plan.action;summary()}
+$('add').onclick=()=>{plan.units.push({name:'New unit',sector:'B2B services',a:0,b:0,c:0});units();summary()};$('month').onchange=e=>{month=Number(e.target.value);actual();summary()};$('actual').oninput=e=>{if(!e.target.validity.valid)return;if(e.target.value==='')delete plan.actuals[key()];else plan.actuals[key()]=Number(e.target.value);summary()};for(const k of ['owner','action'])$(k).oninput=e=>plan[k]=e.target.value;
+function valid(p){const num=x=>typeof x==='number'&&Number.isFinite(x)&&x>=0;return p&&p.version===1&&validDiligence(p.diligence)&&(p.budget==null||(typeof p.budget==='object'&&!Array.isArray(p.budget)&&Object.values(p.budget).every(num)))&&['India','Global'].includes(p.region)&&['INR','USD','EUR','GBP','AED','CAD','AUD','JPY'].includes(p.currency)&&Number.isInteger(p.year)&&p.year>=100&&p.year<=9999&&Number.isInteger(p.start)&&p.start>=1&&p.start<=12&&num(p.target)&&['name','owner','action'].every(k=>typeof p[k]==='string')&&p.actuals&&typeof p.actuals==='object'&&!Array.isArray(p.actuals)&&Object.values(p.actuals).every(num)&&Array.isArray(p.units)&&p.units.length>0&&p.units.every(u=>u&&Object.hasOwn(profiles,u.sector)&&typeof u.name==='string'&&['a','b','c'].every(k=>num(u[k]))&&u.b<=(profiles[u.sector][4]??Infinity)&&Number.isFinite(u.a*u.b*u.c))}
+$('save').onclick=()=>{if(!valid(plan)||![...document.querySelectorAll('input[type=number]')].every(e=>e.reportValidity())){$('status').textContent='Check the highlighted inputs before saving.';return}let url=URL.createObjectURL(new Blob([JSON.stringify(plan,null,2)],{type:'application/json'}));let a=node('a');a.href=url;a.download='operating-plan.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),3000);$('status').textContent='Plan file prepared.'};$('open').onclick=()=>$('file').click();$('file').onchange=async e=>{try{let f=e.target.files[0];if(!f)return;if(f.size>1000000)throw Error();let p=JSON.parse(await f.text());if(!valid(p))throw Error();activeId=crypto.randomUUID();headRevision=viewedRevision=0;savedState=null;plan=p;month=0;draw();$('status').textContent='Plan loaded.'}catch{$('status').textContent='Choose a valid AOP Studio plan file.'}e.target.value=''};$('print').onclick=()=>window.print();
+const budgetLines = [
+  ['direct','Direct costs','Annual input, production or delivery costs.'],
+  ['payroll','Operating payroll','Include salaries outside direct costs.'],
+  ['overhead','Other operating costs','Exclude interest, tax, depreciation and amortisation.'],
+  ['capex','Capital expenditure','Planned asset purchases for the year.']
+];
+function budgetInputs(){
+  const grid=$('budgetInputs');grid.replaceChildren();
+  for(const [key,title,hint] of budgetLines){
+    const label=node('label',title),input=node('input');
+    input.type='number';input.min=0;input.step='any';input.placeholder='Enter amount';
+    input.value=plan.budget?.[key]??'';
+    input.oninput=()=>{
+      if(!input.validity.valid)return;
+      plan.budget??={};
+      if(input.value==='')delete plan.budget[key];else plan.budget[key]=Number(input.value);
+      budgetSummary();refreshHeading()
+    };
+    label.append(input,node('small',hint));grid.append(label);
+  }
+}
+function budgetSummary(){
+  const budget=plan.budget||{},revenue=forecast();
+  const gross=budget.direct==null?null:revenue-budget.direct;
+  const ebitda=gross==null||budget.payroll==null||budget.overhead==null?null:gross-budget.payroll-budget.overhead;
+  $('gross').textContent=gross==null?'Awaiting direct costs':money(gross);
+  $('ebitda').textContent=ebitda==null?'Awaiting operating costs':money(ebitda);
+  $('margin').textContent=ebitda==null||!revenue?'—':(100*ebitda/revenue).toFixed(1)+'%';
+  $('capexAmount').textContent=budget.capex==null?'Awaiting capex estimate':money(budget.capex);
+}
+
+const evidenceFields = [
+  ['ledgerRevenue','Revenue in the general ledger'], ['supportedRevenue','Revenue in supporting schedule'],
+  ['reportedEbitda','Reported historical EBITDA'], ['adjustment','Net EBITDA adjustment (+/−)'],
+  ['debt','Interest-bearing debt'], ['cash','Unrestricted cash and equivalents']
+];
+function validDiligence(d) {
+  if(d===undefined)return true;
+  if(!d||typeof d!=='object'||Array.isArray(d))return false;
+  const record=d.records??{};
+  return ['period','owner','note'].every(k=>d[k]===undefined||typeof d[k]==='string')
+    &&record&&typeof record==='object'&&!Array.isArray(record)
+    &&Object.entries(record).every(([key,r])=>evidenceFields.some(([field])=>key===field)
+      &&r&&typeof r==='object'&&!Array.isArray(r)&&(r.amount===undefined||Number.isFinite(r.amount))
+      &&(r.source===undefined||typeof r.source==='string'));
+}
+function writeEvidence(key,patch){
+  plan.diligence??={};plan.diligence.records??={};
+  Object.assign(plan.diligence.records[key]??={},patch);
+  refreshEvidence();refreshHeading();
+}
+function drawEvidence(){
+  const d=plan.diligence??{};
+  for(const [id,key] of [['fddPeriod','period'],['fddOwner','owner'],['fddNote','note']]){
+    $(id).value=d[key]??'';
+    $(id).oninput=e=>{plan.diligence??={};plan.diligence[key]=e.target.value;refreshEvidence();refreshHeading()};
+  }
+  const root=$('evidenceRows');root.replaceChildren();
+  for(const [key,title] of evidenceFields){
+    const row=node('fieldset'), legend=node('legend',title),grid=node('div');
+    const amount=node('input'),source=node('input'),a=node('label','Amount'),s=node('label','Evidence reference');
+    row.className='evidence';grid.className='fields';amount.type='number';amount.step='any';
+    amount.setAttribute('aria-label',title+' amount');source.setAttribute('aria-label',title+' source');
+    amount.value=d.records?.[key]?.amount??'';source.value=d.records?.[key]?.source??'';
+    source.placeholder='File, page or sheet / row';
+    amount.oninput=()=>{if(amount.validity.valid)writeEvidence(key,{amount:amount.value===''?undefined:Number(amount.value)})};
+    source.oninput=()=>writeEvidence(key,{source:source.value});
+    a.append(amount);s.append(source);grid.append(a,s);row.append(legend,grid);root.append(row);
+  }
+  refreshEvidence();
+}
+function refreshEvidence(){
+  const d=plan.diligence??{},r=d.records??{},root=$('findings');
+  root.replaceChildren();
+  const backed=evidenceFields.filter(([k])=>Number.isFinite(r[k]?.amount)&&r[k]?.source?.trim()).length;
+  $('evidenceCoverage').textContent=backed+' of 6 amounts have a source reference.'+(!d.period?.trim()?' Add the reporting period.':'');
+  for(const [title,left,right,sign,formula] of [
+    ['Revenue difference','ledgerRevenue','supportedRevenue',-1,'Ledger revenue less supporting schedule'],
+    ['Adjusted EBITDA','reportedEbitda','adjustment',1,'Reported historical EBITDA plus the signed adjustment'],
+    ['Net debt','debt','cash',-1,'Interest-bearing debt less unrestricted cash']
+  ]){
+    const box=node('div'),ready=Number.isFinite(r[left]?.amount)&&Number.isFinite(r[right]?.amount);
+    const amount=ready?r[left].amount+sign*r[right].amount:null;
+    box.className='finding';box.append(node('h3',title),node('b',ready?money(amount):'Awaiting inputs'),node('small',formula));
+    if(ready&&title==='Revenue difference'&&amount!==0)box.append(node('p','Investigate the difference and record the explanation below.'));
+    if(ready&&(!r[left]?.source?.trim()||!r[right]?.source?.trim()))box.append(node('small','Source reference missing.'));
+    root.append(box);
+  }
+}
+function exportRows(filename,rows){
+  function cell(v){
+    const raw=String(v??'');
+    const safe=typeof v==='string'&&/^[\s]*[=+@-]/.test(raw)?"'"+raw:raw;
+    return '"'+safe.replaceAll('"','""')+'"';
+  }
+  const file=new Blob(['\uFEFF',rows.map(row=>row.map(cell).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'});
+  const a=node('a'),url=URL.createObjectURL(file);a.href=url;a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+$('evidenceExport').onclick=()=>{
+  const d=plan.diligence??{};exportRows('financial-due-diligence.csv',[
+    ['Period','Review owner','Currency','Evidence item','Amount','Source','Follow-up'],
+    ...evidenceFields.map(([k,title])=>[d.period,d.owner,plan.currency,title,d.records?.[k]?.amount,d.records?.[k]?.source,d.note])]);
+};
+$('monthlyExport').onclick=()=>exportRows('monthly-review.csv',[
+  ['Month','Currency','Forecast','Actual','Variance'],
+  ...Array.from($('month').options,o=>{const v=plan.actuals[o.text];return [o.text,plan.currency,forecast()/12,v,v==null?'':v-forecast()/12]})]);
+
+const defaultPlan = structuredClone(plan);
+const workspacePath = document.querySelector('meta[name=workspace-path]')?.content || '';
+const workspaceRole = document.querySelector('meta[name=workspace-role]')?.content || '';
+const serverMode = Boolean(document.querySelector('meta[name="plan-storage"]'));
+let activeId = crypto.randomUUID();
+let headRevision = 0;
+let viewedRevision = 0;
+let savedState = null;
+let pendingSave = false;
+let dbPromise;
+$('storageMode').textContent = workspacePath ? (workspaceRole+' workspace') : serverMode ? 'Local workspace · SQLite' : 'Personal workspace · This browser';
+
+function database() {
+  if (!dbPromise) dbPromise = new Promise((resolve,reject)=>{
+    const req=indexedDB.open('aop-studio-revisions',1);
+    req.onupgradeneeded=()=>req.result.createObjectStore('plans',{keyPath:'id'});
+    req.onsuccess=()=>resolve(req.result);
+    req.onerror=()=>reject(new Error('Browser storage is unavailable. Use Download JSON in Plan settings.'));
+  });
+  return dbPromise;
+}
+async function browserTransaction(mode,work) {
+  const db=await database();
+  return new Promise((resolve,reject)=>{
+    const tx=db.transaction('plans',mode);
+    let result,reason;
+    work(tx.objectStore('plans'),value=>{result=value},message=>{reason=message;tx.abort()});
+    tx.oncomplete=()=>resolve(result);
+    tx.onabort=()=>reject(new Error(reason||'The save could not finish. Download a JSON copy of your plan.'));
+    tx.onerror=()=>{};
+  });
+}
+async function api(path,opts) {
+  if(workspacePath && opts) opts={...opts,headers:{...opts.headers,'X-CSRFToken':document.querySelector('meta[name=csrf-token]').content}};
+  const response=await fetch(workspacePath+'/api/plans'+path,opts);
+  if(response.status===401) throw Error('Your session expired. Download your draft and sign in again.');
+  if(response.status===404) throw Error('This company or plan is unavailable. Check your access with the owner.');
+  if(response.status===403) throw Error('Saving is unavailable. Check your access or sign in again.');
+  const data=await response.json();
+  if (!response.ok) throw Error(data.error||'The workspace is unavailable.');
+  return data;
+}
+async function listPlans() {
+  if(serverMode) return api('');
+  return browserTransaction('readonly',(s,ok)=>{const req=s.getAll();req.onsuccess=()=>ok(req.result.map(r=>({id:r.id,name:r.name,revision:r.history.length})))});
+}
+async function getVersion(id,rev) {
+  if(serverMode) return api('/'+id+'/'+rev);
+  return browserTransaction('readonly',(s,ok)=>{const req=s.get(id);req.onsuccess=()=>ok(req.result?.history[rev-1])});
+}
+async function storeVersion(id,expected,snapshot) {
+  if(serverMode) return (await api('/'+id,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({expected,plan:snapshot})})).revision;
+  return browserTransaction('readwrite',(s,ok,fail)=>{
+    const req=s.get(id);
+    req.onsuccess=()=>{
+      const rec=req.result||{id,history:[]};
+      if(rec.history.length!==expected) return fail('A newer revision exists. Reopen it from Saved plans or save your draft as a new plan.');
+      rec.history.push(snapshot);rec.name=snapshot.name;s.put(rec);ok(rec.history.length);
+    };
+  });
+}
+function refreshHeading() {
+  $('companyHeading').textContent=plan.name.trim()||'Untitled plan';
+  $('period').textContent=plan.region+'  /  '+plan.currency+'  /  '+$('month').options[0]?.text+' – '+$('month').options[11]?.text;
+  $('revisionLabel').textContent= !viewedRevision?'Working draft':('Revision '+viewedRevision+(viewedRevision<headRevision?' of '+headRevision:'')+(savedState!==JSON.stringify(plan)?' · Unsaved edits':''));
+}
+function plotMonths(){
+  const root=$('monthBars'), goal=forecast()/12;
+  const options=Array.from($('month').options);
+  const peak=Math.max(1,goal,...options.map(o=>plan.actuals[o.text]??0));
+  root.replaceChildren();
+  for(const o of options){
+    const actual=plan.actuals[o.text],button=node('button'),bars=node('span'),planned=node('i'),observed=node('i');
+    button.type='button';button.setAttribute('aria-label',o.text+', forecast '+money(goal)+', actual '+(actual==null?'pending':money(actual)));
+    button.title=button.getAttribute('aria-label');bars.className='column-pair';
+    planned.style.height=(goal/peak*72)+'px';observed.style.height=((actual??0)/peak*72)+'px';
+    observed.className='observed';bars.append(planned,observed);button.append(bars,node('span',o.text.split(' ')[0]));
+    button.onclick=()=>{month=Number(o.value);$('month').value=month;document.getElementById('actual').value=actual??'';summary();location.hash='tracking';selectTab('tracking');$('actual').focus()};
+    root.append(button);
+  }
+}
+function syncDashboard(){
+  plotMonths();
+  budgetSummary();
+  refreshHeading();
+  const f=forecast();
+  const mix=$('mix');mix.replaceChildren();
+  for(const u of plan.units){
+    const v=u.a*u.b*u.c, row=node('div'), caption=node('span'),track=node('div'),bar=node('i');
+    row.className='mixrow';track.className='bar';
+    caption.append(node('b',u.name||'Untitled unit'),node('span',money(v)));
+    bar.style.width=(f?100*v/f:0)+'%';track.append(bar);row.append(caption,track);mix.append(row);
+  }
+  const change=Number($('slider').value);
+  const scenario=f*(1+change/100);
+  $('delta').textContent=(change>0?'+':'')+change+'%';
+  $('scenarioRevenue').textContent=money(scenario);
+  $('scenarioGap').textContent=money(Math.abs(scenario-plan.target))+(scenario<plan.target?' below target':' above or at target');
+  const rows=$('ledger');rows.replaceChildren();
+  for(const opt of $('month').options){
+    const value=plan.actuals[opt.text],tr=node('tr');
+    if($('monthFilter').value==='below'&&(value==null||value>=f/12))continue;
+    if($('monthFilter').value==='missing'&&value!=null)continue;
+    for(const item of [opt.text,money(f/12),value==null?'—':money(value),value==null?'—':money(value-f/12)])tr.append(node('td',item));
+    rows.append(tr);
+  }
+}
+function selectTab(id){
+  if(!Array.from(document.querySelectorAll('.panel')).some(p=>p.id===id)) id='overview';
+  document.querySelectorAll('.panel').forEach(p=>p.hidden=p.id!==id);
+  document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tab===id)));
+}
+for(const b of document.querySelectorAll('[data-tab],[data-go]'))b.onclick=()=>{const id=b.dataset.tab||b.dataset.go;location.hash=id;selectTab(id)};
+window.addEventListener('hashchange',()=>selectTab(location.hash.slice(1)));
+$('monthFilter').onchange=syncDashboard;
+$('slider').oninput=syncDashboard;
+function canPersist(){
+  if(!valid(plan))return false;
+  for(const el of document.querySelectorAll('input[type=number]')){
+    if(!el.validity.valid){selectTab(el.closest('.panel').id);el.reportValidity();return false}
+  }
+  return true;
+}
+async function commit(copy=false){
+  if(workspaceRole==='viewer') return;
+  if(pendingSave||!canPersist())return;
+  pendingSave=true;
+  const snapshot=structuredClone(plan),id=copy?crypto.randomUUID():activeId;
+  $('commit').disabled=true;$('library').disabled=true;
+  try{
+    const revision=await storeVersion(id,copy?0:headRevision,snapshot);
+    activeId=id;viewedRevision=headRevision=revision;savedState=JSON.stringify(snapshot);
+    $('feedback').textContent='Saved revision '+revision+'.';refreshHeading();
+    if($('shelf').open)$('shelf').close();
+  }catch(err){$('feedback').textContent=err.message;$('shelfNote').textContent=err.message}
+  finally{pendingSave=false;$('commit').disabled=false;$('library').disabled=false}
+}
+function dirty(){return savedState!==null?JSON.stringify(plan)!==savedState:JSON.stringify(plan)!==JSON.stringify(defaultPlan)}
+function replaceDraft(p,id,rev,head){
+  plan=p;activeId=id;viewedRevision=rev;headRevision=head;savedState=rev?JSON.stringify(p):null;month=0;
+  $('slider').value=0;draw();selectTab('overview');$('feedback').textContent='';$('shelf').close()
+}
+async function openShelf(){
+  $('shelf').showModal();$('shelfRows').replaceChildren();$('shelfNote').textContent='Loading saved plans…';
+  try{
+    const list=await listPlans();
+    $('shelfNote').textContent=list.length?'Choose a plan and revision. Saving from an earlier revision creates a new entry in its history.':'Your first saved plan will appear here.';
+    for(const item of list){
+      const row=node('div'),choice=node('select'),btn=node('button','Open revision');
+      row.className='history';choice.setAttribute('aria-label',item.name+' revisions');
+      for(let n=item.revision;n>=1;n--)choice.add(new Option('Revision '+n,n));
+      btn.onclick=async()=>{
+        if(dirty()&&!confirm('Replace the current unsaved draft?'))return;
+        try{const n=Number(choice.value),p=await getVersion(item.id,n);if(!valid(p))throw Error('Plan data is incomplete.');replaceDraft(p,item.id,n,item.revision)}catch(err){$('shelfNote').textContent=err.message}
+      };
+      row.append(node('strong',item.name||'Untitled plan'),choice,btn);$('shelfRows').append(row);
+    }
+  }catch(err){$('shelfNote').textContent=err.message}
+}
+$('library').onclick=openShelf;$('dismiss').onclick=()=>$('shelf').close();$('commit').onclick=()=>commit();$('copyPlan').onclick=()=>commit(true);
+$('newPlan').onclick=()=>{
+  if(dirty()&&!confirm('Replace the current unsaved draft?'))return;
+  const fresh=structuredClone(defaultPlan);fresh.name='Untitled plan';fresh.target=0;Object.assign(fresh.units[0],{name:'First unit',a:0,b:0,c:0});
+  replaceDraft(fresh,crypto.randomUUID(),0,0);selectTab('settings')
+};
+document.addEventListener('input',refreshHeading);
+if(workspaceRole==='viewer'){ $('commit').hidden=true; $('copyPlan').hidden=true; }
+window.addEventListener('beforeunload',e=>{if(dirty()){e.preventDefault();e.returnValue=''}});
+draw();selectTab(location.hash.slice(1));
+
+</script></html>
